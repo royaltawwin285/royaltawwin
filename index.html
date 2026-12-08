@@ -1,1 +1,278 @@
 
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal တော်ဝင် — ဖိတ်စာ၊ ယပ်တောင် နှင့် ဓာတ်ပုံလုပ်ငန်း</title>
+    <style>
+        :root {
+            --primary: #581c2c;
+            --primary-dark: #3b101c;
+            --gold: #d4af37;
+            --gold-light: #fef9c3;
+            --bg: #fdfbf7;
+            --card: #ffffff;
+            --text: #1f2937;
+            --muted: #6b7280;
+            --border: #f3e8d2;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Pyidaungsu', 'Myanmar Text', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        /* Header / Banner Section */
+        header {
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+            color: #ffffff;
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 5px solid var(--gold);
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: rgba(212, 175, 55, 0.2);
+            color: var(--gold-light);
+            border: 1px solid var(--gold);
+            padding: 5px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            color: var(--gold-light);
+            margin-bottom: 10px;
+            letter-spacing: 0.5px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #f3e8d2;
+            max-width: 600px;
+            margin: 0 auto 25px auto;
+        }
+
+        .btn-call {
+            display: inline-block;
+            background-color: var(--gold);
+            color: var(--primary-dark);
+            text-decoration: none;
+            font-weight: bold;
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-size: 1.05rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .btn-call:hover {
+            background-color: var(--gold-light);
+            transform: translateY(-2px);
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            color: var(--primary);
+            font-size: 1.6rem;
+            margin-bottom: 10px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--muted);
+            margin-bottom: 35px;
+            font-size: 0.95rem;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-bottom: 50px;
+        }
+
+        .service-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-top: 4px solid var(--gold);
+            border-radius: 12px;
+            padding: 28px 22px;
+            box-shadow: 0 4px 15px rgba(88, 28, 44, 0.05);
+            transition: transform 0.2s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .service-icon {
+            font-size: 2.2rem;
+            margin-bottom: 12px;
+        }
+
+        .service-card h3 {
+            color: var(--primary);
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+        }
+
+        .service-card p {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        /* Contact & Location Box */
+        .contact-box {
+            background: var(--card);
+            border: 2px solid var(--gold);
+            border-radius: 14px;
+            padding: 35px 25px;
+            text-align: center;
+            box-shadow: 0 6px 20px rgba(88, 28, 44, 0.08);
+        }
+
+        .contact-box h2 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+
+        .info-list {
+            list-style: none;
+            max-width: 500px;
+            margin: 0 auto 25px auto;
+            text-align: left;
+        }
+
+        .info-list li {
+            padding: 12px 15px;
+            border-bottom: 1px solid var(--border);
+            font-size: 1.05rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .info-list li:last-child {
+            border-bottom: none;
+        }
+
+        .info-list a {
+            color: var(--primary);
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-dark);
+            color: #e5e7eb;
+            text-align: center;
+            padding: 25px 15px;
+            font-size: 0.9rem;
+            margin-top: 40px;
+        }
+
+        footer span {
+            color: var(--gold);
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.7rem;
+            }
+            header {
+                padding: 45px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="badge">✨ အရည်အသွေးမြင့် ဝန်ဆောင်မှု ✨</div>
+        <h1>Royal တော်ဝင်</h1>
+        <p>ဖိတ်စာ၊ ယပ်တောင် နှင့် ဓာတ်ပုံလုပ်ငန်း</p>
+        <a href="tel:09400361961" class="btn-call">📞 ဖုန်းဆက်ရန် - 09400361961</a>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+        
+        <h2 class="section-title">ကျွန်ုပ်တို့၏ ဝန်ဆောင်မှုများ</h2>
+        <p class="section-subtitle">မင်္ဂလာပွဲနှင့် အလှူမင်္ဂလာ အခမ်းအနားများအတွက် စိတ်တိုင်းကျ ဆောင်ရွက်ပေးနေပါသည်</p>
+
+        <div class="services-grid">
+            <!-- Service 1 -->
+            <div class="service-card">
+                <div class="service-icon">💌</div>
+                <h3>ဖိတ်စာ အမျိုးမျိုး</h3>
+                <p>မင်္ဂလာဆောင်ဖိတ်စာ၊ ရှင်ပြုအလှူဖိတ်စာနှင့် အခမ်းအနားဖိတ်စာ အမျိုးမျိုးကို ခေတ်မီဒီဇိုင်းဆန်းများဖြင့် သေသပ်လှပစွာ ရိုက်နှိပ်ပေးပါသည်။</p>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-card">
+                <div class="service-icon">🪭</div>
+                <h3>အမှတ်တရ ယပ်တောင်</h3>
+                <p>အလှူမင်္ဂလာနှင့် ပွဲလမ်းသဘင်များအတွက် အရည်အသွေးကောင်းမွန်ပြီး တာရှည်ခံသော အမှတ်တရ ယပ်တောင်အမျိုးမျိုးကို စိတ်တိုင်းကျ ပြုလုပ်ပေးပါသည်။</p>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-card">
+                <div class="service-icon">📸</div>
+                <h3>ဓာတ်ပုံလုပ်ငန်း</h3>
+                <p>အမှတ်တရ ဓာတ်ပုံရိုက်ကူးခြင်း၊ ဓာတ်ပုံဟောင်းများ ပြန်လည်ပြုပြင်ခြင်းနှင့် ကြည်လင်ပြတ်သားစွာ ပုံထုတ်ပေးခြင်း ဝန်ဆောင်မှုများ ဆောင်ရွက်ပေးပါသည်။</p>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="contact-box">
+            <h2>ဆက်သွယ်စုံစမ်းရန်</h2>
+            <ul class="info-list">
+                <li>
+                    <span>🏢</span>
+                    <div><strong>လုပ်ငန်းအမည်:</strong> Royal တော်ဝင်</div>
+                </li>
+                <li>
+                    <span>📞</span>
+                    <div><strong>ဖုန်းနံပါတ်:</strong> <a href="tel:09400361961">09400361961</a></div>
+                </li>
+                <li>
+                    <span>📍</span>
+                    <div><strong>လိပ်စာ:</strong> မြင်းမူမြို့နယ် ၊ စည်ပင်ရွာ</div>
+                </li>
+            </ul>
+            <a href="tel:09400361961" class="btn-call">ယခုပဲ ဖုန်းခေါ်ဆိုပါ</a>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 <span>Royal တော်ဝင်</span> — ဖိတ်စာ၊ ယပ်တောင် နှင့် ဓာတ်ပုံလုပ်ငန်း။ မြင်းမူမြို့နယ် ၊ စည်ပင်ရွာ။</p>
+    </footer>
+
+</body>
+</html>
